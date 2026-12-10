@@ -1,0 +1,32 @@
+package com.yunxuan.interfaces.config;
+
+import com.yunxuan.common.TraceContext;
+import com.yunxuan.common.util.IdWorker;
+import jakarta.servlet.FilterChain;
+import jakarta.servlet.ServletException;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+import org.springframework.stereotype.Component;
+import org.springframework.web.filter.OncePerRequestFilter;
+
+import java.io.IOException;
+
+/**
+ * 链路追踪过滤器。为每个请求分配 traceId 并写入响应头，
+ * 便于日志关联与问题排查。
+ */
+@Component
+public class TraceFilter extends OncePerRequestFilter {
+    @Override
+    protected void doFilterInternal(HttpServletRequest request, HttpServletResponse response,
+                                    FilterChain chain) throws ServletException, IOException {
+        String traceId = IdWorker.next("T");
+        TraceContext.set(traceId);
+        response.setHeader("X-Trace-Id", traceId);
+        try {
+            chain.doFilter(request, response);
+        } finally {
+            TraceContext.clear();
+        }
+    }
+}

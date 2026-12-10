@@ -1,0 +1,14 @@
+/workspace/domain/src/main/java/com/yunxuan/domain/entity/User.java
+/workspace/domain/src/main/java/com/yunxuan/domain/service/PricingService.java
+/workspace/domain/src/main/java/com/yunxuan/domain/entity/Coupon.java
+/workspace/domain/src/main/java/com/yunxuan/domain/entity/Product.java
+/workspace/domain/src/main/java/com/yunxuan/domain/event/DomainEvent.java
+/workspace/domain/src/main/java/com/yunxuan/domain/entity/Order.java
+/workspace/domain/src/main/java/com/yunxuan/domain/event/DomainEventPublisher.java
+/workspace/domain/src/main/java/com/yunxuan/domain/repository/OrderRepository.java
+/workspace/domain/src/main/java/com/yunxuan/domain/event/OrderPaidEvent.java
+/workspace/domain/src/main/java/com/yunxuan/domain/order/OrderStatus.java
+/workspace/domain/src/main/java/com/yunxuan/domain/repository/ProductRepository.java
+/workspace/domain/src/main/java/com/yunxuan/domain/repository/CouponRepository.java
+/workspace/domain/src/main/java/com/yunxuan/domain/repository/UserRepository.java
+/workspace/domain/src/main/java/com/yunxuan/domain/entity/OrderItem.java
