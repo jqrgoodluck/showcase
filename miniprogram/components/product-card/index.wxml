@@ -1,0 +1,11 @@
+<!-- 商品卡片：仅保留结构分区，数据由 properties.product 传入 -->
+<view class="pc" bindtap="onTap">
+  <view class="pc-cover"><text class="pc-emoji">{{product.emoji || '▣'}}</text></view>
+  <view class="pc-body">
+    <text class="pc-name">{{product.name || '商品名称'}}</text>
+    <view class="pc-foot">
+      <text class="pc-price">¥{{product.price || '0.00'}}</text>
+      <text class="pc-tag">{{product.tag || '演示'}}</text>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,33 @@
+<!--
+  分类（页面骨架）
+  分类框架：左侧一级分类 + 右侧子分类与排序
+  说明：本文件只用于展示原生 WXML 的结构组织与组件引用方式，不含业务实现。
+-->
+<view class="page ">
+  <!-- 一级分类导航：演示骨架，仅保留结构分区 -->
+  <view class="card section cat-side">
+    <section-title title="一级分类导航" extra="演示占位"></section-title>
+    <view class="section-bd">
+      <text class="muted">[ 骨架 ] 业务数据由 api 层提供，演示版不实现</text>
+    </view>
+  </view>
+  <!-- 子分类与排序：演示骨架，仅保留结构分区 -->
+  <view class="card section cat-main">
+    <section-title title="子分类与排序" extra="演示占位"></section-title>
+    <view class="section-bd">
+      <text class="muted">[ 骨架 ] 业务数据由 api 层提供，演示版不实现</text>
+    </view>
+  </view>
+  <!-- 商品列表：演示骨架，仅保留结构分区 -->
+  <view class="card section product-list">
+    <section-title title="商品列表" extra="演示占位"></section-title>
+    <view class="section-bd">
+      <text class="muted">[ 骨架 ] 业务数据由 api 层提供，演示版不实现</text>
+    </view>
+  </view>
+  <!-- 原生模板语法示例：wx:for / wx:key / 数据绑定（演示版 modules 为空） -->
+  <block wx:for="{{modules}}" wx:key="id">
+    <text class="muted">{{item.title}}</text>
+  </block>
+
+</view>

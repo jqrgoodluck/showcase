@@ -1,0 +1,33 @@
+<!--
+  订单列表（页面骨架）
+  订单框架：状态标签页 / 订单卡片 / 空态
+  说明：本文件只用于展示原生 WXML 的结构组织与组件引用方式，不含业务实现。
+-->
+<view class="page ">
+  <!-- 状态标签页：演示骨架，仅保留结构分区 -->
+  <view class="card section status-tabs">
+    <section-title title="状态标签页" extra="演示占位"></section-title>
+    <view class="section-bd">
+      <text class="muted">[ 骨架 ] 业务数据由 api 层提供，演示版不实现</text>
+    </view>
+  </view>
+  <!-- 订单卡片列表：演示骨架，仅保留结构分区 -->
+  <view class="card section order-list">
+    <section-title title="订单卡片列表" extra="演示占位"></section-title>
+    <view class="section-bd">
+      <text class="muted">[ 骨架 ] 业务数据由 api 层提供，演示版不实现</text>
+    </view>
+  </view>
+  <!-- 空态占位：演示骨架，仅保留结构分区 -->
+  <view class="card section empty-state">
+    <section-title title="空态占位" extra="演示占位"></section-title>
+    <view class="section-bd">
+      <text class="muted">[ 骨架 ] 业务数据由 api 层提供，演示版不实现</text>
+    </view>
+  </view>
+  <!-- 原生模板语法示例：wx:for / wx:key / 数据绑定（演示版 modules 为空） -->
+  <block wx:for="{{modules}}" wx:key="id">
+    <text class="muted">{{item.title}}</text>
+  </block>
+
+</view>

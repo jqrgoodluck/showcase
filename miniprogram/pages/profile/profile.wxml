@@ -1,0 +1,40 @@
+<!--
+  我的（页面骨架）
+  个人中心框架：用户卡 / 资产概览 / 订单入口 / 功能菜单
+  说明：本文件只用于展示原生 WXML 的结构组织与组件引用方式，不含业务实现。
+-->
+<view class="page ">
+  <!-- 用户信息卡：演示骨架，仅保留结构分区 -->
+  <view class="card section user-card">
+    <section-title title="用户信息卡" extra="演示占位"></section-title>
+    <view class="section-bd">
+      <text class="muted">[ 骨架 ] 业务数据由 api 层提供，演示版不实现</text>
+    </view>
+  </view>
+  <!-- 资产概览：演示骨架，仅保留结构分区 -->
+  <view class="card section asset-grid">
+    <section-title title="资产概览" extra="演示占位"></section-title>
+    <view class="section-bd">
+      <text class="muted">[ 骨架 ] 业务数据由 api 层提供，演示版不实现</text>
+    </view>
+  </view>
+  <!-- 订单状态入口：演示骨架，仅保留结构分区 -->
+  <view class="card section order-entry">
+    <section-title title="订单状态入口" extra="演示占位"></section-title>
+    <view class="section-bd">
+      <text class="muted">[ 骨架 ] 业务数据由 api 层提供，演示版不实现</text>
+    </view>
+  </view>
+  <!-- 功能菜单：演示骨架，仅保留结构分区 -->
+  <view class="card section menu-list">
+    <section-title title="功能菜单" extra="演示占位"></section-title>
+    <view class="section-bd">
+      <text class="muted">[ 骨架 ] 业务数据由 api 层提供，演示版不实现</text>
+    </view>
+  </view>
+  <!-- 原生模板语法示例：wx:for / wx:key / 数据绑定（演示版 modules 为空） -->
+  <block wx:for="{{modules}}" wx:key="id">
+    <text class="muted">{{item.title}}</text>
+  </block>
+
+</view>

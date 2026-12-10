@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "首页",
+  "usingComponents": {
+    "section-title": "/components/section-title/index",
+    "product-card": "/components/product-card/index"
+  },
+  "enablePullDownRefresh": false
+}

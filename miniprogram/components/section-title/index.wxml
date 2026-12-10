@@ -1,0 +1,6 @@
+<!-- 区块标题：演示 slot 占位 -->
+<view class="st">
+  <text class="st-title">{{title}}</text>
+  <text class="st-extra">{{extra}}</text>
+  <slot></slot>
+</view>

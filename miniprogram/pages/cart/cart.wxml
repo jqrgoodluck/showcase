@@ -1,0 +1,33 @@
+<!--
+  购物车（页面骨架）
+  购物车框架：勾选清单 / 金额汇总 / 结算栏
+  说明：本文件只用于展示原生 WXML 的结构组织与组件引用方式，不含业务实现。
+-->
+<view class="page page-with-bottom">
+  <!-- 商品勾选清单：演示骨架，仅保留结构分区 -->
+  <view class="card section cart-list">
+    <section-title title="商品勾选清单" extra="演示占位"></section-title>
+    <view class="section-bd">
+      <text class="muted">[ 骨架 ] 业务数据由 api 层提供，演示版不实现</text>
+    </view>
+  </view>
+  <!-- 金额汇总：演示骨架，仅保留结构分区 -->
+  <view class="card section amount-bar">
+    <section-title title="金额汇总" extra="演示占位"></section-title>
+    <view class="section-bd">
+      <text class="muted">[ 骨架 ] 业务数据由 api 层提供，演示版不实现</text>
+    </view>
+  </view>
+  <!-- 结算操作栏：演示骨架，仅保留结构分区 -->
+  <view class="card section checkout-bar">
+    <section-title title="结算操作栏" extra="演示占位"></section-title>
+    <view class="section-bd">
+      <text class="muted">[ 骨架 ] 业务数据由 api 层提供，演示版不实现</text>
+    </view>
+  </view>
+  <!-- 原生模板语法示例：wx:for / wx:key / 数据绑定（演示版 modules 为空） -->
+  <block wx:for="{{modules}}" wx:key="id">
+    <text class="muted">{{item.title}}</text>
+  </block>
+
+</view>

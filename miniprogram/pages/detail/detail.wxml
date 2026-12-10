@@ -1,0 +1,40 @@
+<!--
+  商品详情（页面骨架）
+  详情框架：主图与价格 / 规格参数 / 购买须知 / 底部操作
+  说明：本文件只用于展示原生 WXML 的结构组织与组件引用方式，不含业务实现。
+-->
+<view class="page page-with-bottom">
+  <!-- 主图与价格：演示骨架，仅保留结构分区 -->
+  <view class="card section goods-head">
+    <section-title title="主图与价格" extra="演示占位"></section-title>
+    <view class="section-bd">
+      <text class="muted">[ 骨架 ] 业务数据由 api 层提供，演示版不实现</text>
+    </view>
+  </view>
+  <!-- 规格参数：演示骨架，仅保留结构分区 -->
+  <view class="card section spec-block">
+    <section-title title="规格参数" extra="演示占位"></section-title>
+    <view class="section-bd">
+      <text class="muted">[ 骨架 ] 业务数据由 api 层提供，演示版不实现</text>
+    </view>
+  </view>
+  <!-- 购买须知：演示骨架，仅保留结构分区 -->
+  <view class="card section notice-block">
+    <section-title title="购买须知" extra="演示占位"></section-title>
+    <view class="section-bd">
+      <text class="muted">[ 骨架 ] 业务数据由 api 层提供，演示版不实现</text>
+    </view>
+  </view>
+  <!-- 底部操作栏：演示骨架，仅保留结构分区 -->
+  <view class="card section action-bar">
+    <section-title title="底部操作栏" extra="演示占位"></section-title>
+    <view class="section-bd">
+      <text class="muted">[ 骨架 ] 业务数据由 api 层提供，演示版不实现</text>
+    </view>
+  </view>
+  <!-- 原生模板语法示例：wx:for / wx:key / 数据绑定（演示版 modules 为空） -->
+  <block wx:for="{{modules}}" wx:key="id">
+    <text class="muted">{{item.title}}</text>
+  </block>
+
+</view>

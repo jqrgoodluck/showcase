@@ -1,0 +1,4 @@
+/* 订单列表 · 页面布局骨架；颜色与间距统一引用 app.wxss 设计令牌 */
+.section { margin-bottom: 20rpx; }
+.section-bd { padding: 20rpx 0 4rpx; }
+.status-tabs { min-height: 120rpx; }

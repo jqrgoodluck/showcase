@@ -1,0 +1,77 @@
+/**
+ * 全局设计令牌与原子样式（架构骨架）
+ * 页面样式只写布局，颜色/间距一律引用这里的变量，保证视觉可统一换肤。
+ */
+page {
+  --bg: #080d19;
+  --panel: #101a2e;
+  --line: rgba(148, 163, 184, 0.14);
+  --text: #e8eefb;
+  --text-sub: #a4b3cd;
+  --text-muted: #6f809d;
+  --primary: #5b8cff;
+  --primary-2: #8b5cf6;
+  --success: #34d399;
+  --warn: #fbbf24;
+  --radius: 16rpx;
+
+  background: var(--bg);
+  color: var(--text);
+  font-size: 28rpx;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 24rpx;
+  box-sizing: border-box;
+}
+
+.card {
+  background: var(--panel);
+  border: 1rpx solid var(--line);
+  border-radius: var(--radius);
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+}
+
+.row { display: flex; align-items: center; }
+.row-between { display: flex; align-items: center; justify-content: space-between; }
+.col { display: flex; flex-direction: column; }
+.flex-1 { flex: 1; }
+.gap-16 { gap: 16rpx; }
+
+.title { font-size: 32rpx; font-weight: 600; color: var(--text); }
+.sub-title { font-size: 26rpx; color: var(--text-sub); }
+.muted { font-size: 24rpx; color: var(--text-muted); }
+.primary { color: var(--primary); }
+.price { color: var(--success); font-weight: 600; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16rpx 32rpx;
+  border-radius: 12rpx;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1rpx solid var(--line);
+  font-size: 26rpx;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), var(--primary-2));
+  border: none;
+  color: #ffffff;
+}
+
+.fixed-bottom {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 20rpx 24rpx;
+  background: var(--panel);
+  border-top: 1rpx solid var(--line);
+}
+
+.page-with-bottom { padding-bottom: 140rpx; }

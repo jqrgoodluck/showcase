@@ -1,0 +1,8 @@
+.pc { display: flex; flex-direction: column; background: var(--panel); border: 1rpx solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.pc-cover { height: 180rpx; display: flex; align-items: center; justify-content: center; background: rgba(91,140,255,0.08); }
+.pc-emoji { font-size: 64rpx; }
+.pc-body { padding: 16rpx; }
+.pc-name { font-size: 26rpx; color: var(--text); }
+.pc-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 12rpx; }
+.pc-price { font-size: 28rpx; color: var(--success); font-weight: 600; }
+.pc-tag { font-size: 20rpx; color: var(--text-muted); }
