@@ -1,0 +1,4 @@
+/workspace/application/src/main/java/com/yunxuan/application/service/CatalogAppService.java
+/workspace/application/src/main/java/com/yunxuan/application/service/OrderAppService.java
+/workspace/application/src/main/java/com/yunxuan/application/service/AuthAppService.java
+/workspace/application/src/main/java/com/yunxuan/application/event/OrderPaidHandler.java

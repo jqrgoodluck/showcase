@@ -1,0 +1,5 @@
+com/yunxuan/application/event/OrderPaidHandler.class
+com/yunxuan/application/service/CatalogAppService.class
+com/yunxuan/application/service/AuthAppService.class
+com/yunxuan/application/service/OrderAppService$CartLine.class
+com/yunxuan/application/service/OrderAppService.class
